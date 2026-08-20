@@ -57,9 +57,6 @@ export function Gallery() {
       <div className="container mx-auto">
         <div className="text-center mb-24">
           <h2 className="text-4xl md:text-6xl font-serif mb-6">FOLLOW THE SWEET LIFE</h2>
-          <a href="#" className="text-sm tracking-widest uppercase hover:text-earth-green transition-colors border-b border-espresso pb-1">
-            @alxbakehouse
-          </a>
         </div>
 
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-8 auto-rows-auto">
